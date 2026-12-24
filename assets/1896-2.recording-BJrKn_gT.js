@@ -1,11 +1,11 @@
 var e=`{
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "recording": {
-    "version": 13,
+    "version": 14,
     "map": "bamboo-road",
-    "data": "3c3e44fa498b2f7f",
+    "data": "00896af75955260c",
     "seed": 1,
-    "ticks": 5038,
+    "ticks": 5028,
     "commands": [
       {"tick":4640,"command":{"type":"charge","player":1,"squads":["bolos-1","bolos-2","#3"],"target":"#4"}},
       {"tick":4640,"command":{"type":"attack","player":1,"squads":["rifles"],"target":"#4"}},

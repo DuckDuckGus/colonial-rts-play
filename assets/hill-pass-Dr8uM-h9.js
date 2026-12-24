@@ -185,7 +185,9 @@ var e=`{
     {"id": "tirador-squad-1", "type": "tirador-squad", "player": 1, "position": {"x": 14, "z": 39}, "facing": "s"},
     {"id": "tirador-squad-2", "type": "tirador-squad", "player": 1, "position": {"x": 15.5, "z": 37}, "facing": "s"},
     {"id": "guardia-civil-patrol-1", "type": "guardia-civil-patrol", "player": 2, "position": {"x": 65, "z": 48}, "facing": "w"},
-    {"id": "cazador-squad-1", "type": "cazador-squad", "player": 2, "position": {"x": 65, "z": 43}, "facing": "w"}
+    {"id": "cazador-squad-1", "type": "cazador-squad", "player": 2, "position": {"x": 65, "z": 43}, "facing": "w"},
+    {"id": "field-cannon-1", "type": "field-cannon", "player": 1, "position": {"x": 3, "z": 44}, "facing": "e"},
+    {"id": "mountain-gun-1", "type": "mountain-gun", "player": 2, "position": {"x": 74, "z": 50}, "facing": "w"}
   ],
   "markers": [
     {"id": "spawn-west", "type": "spawn", "position": {"x": 3, "z": 33}, "player": 1},

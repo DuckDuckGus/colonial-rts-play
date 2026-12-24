@@ -163,7 +163,8 @@ var e=`{
     {"id": "guardia-civil-patrol-1", "type": "guardia-civil-patrol", "player": 2, "position": {"x": 62, "z": 48}, "facing": "s"},
     {"id": "cazador-squad-1", "type": "cazador-squad", "player": 2, "position": {"x": 75, "z": 36}, "facing": "s"},
     {"id": "guardia-civil-patrol-2", "type": "guardia-civil-patrol", "player": 2, "position": {"x": 51, "z": 36}, "facing": "s"},
-    {"id": "cazador-squad-2", "type": "cazador-squad", "player": 2, "position": {"x": 92, "z": 24}, "facing": "sw"}
+    {"id": "cazador-squad-2", "type": "cazador-squad", "player": 2, "position": {"x": 92, "z": 24}, "facing": "sw"},
+    {"id": "mountain-gun-1", "type": "mountain-gun", "player": 2, "position": {"x": 88, "z": 28}, "facing": "s"}
   ],
   "markers": [
     {"id": "spawn-1", "type": "spawn", "position": {"x": 30, "z": 80}, "player": 1},
@@ -173,7 +174,8 @@ var e=`{
     {"id": "casa-real", "type": "capture", "position": {"x": 51, "z": 36}, "radius": 6, "counts": true, "earns": [{"resource": "wealth", "amount": 30}]},
     {"id": "paddies", "type": "capture", "position": {"x": 29, "z": 55}, "radius": 7, "counts": true, "earns": [{"resource": "provisions", "amount": 40}, {"resource": "wealth", "amount": 10}]},
     {"id": "sawpit", "type": "capture", "position": {"x": 44, "z": 88}, "radius": 6, "counts": true, "earns": [{"resource": "materials", "amount": 40}, {"resource": "wealth", "amount": 10}]},
-    {"id": "south-road", "type": "place", "position": {"x": 64, "z": 94}, "facing": "n"}
+    {"id": "south-road", "type": "place", "position": {"x": 64, "z": 94}, "facing": "n"},
+    {"id": "fort-gun", "type": "place", "position": {"x": 88, "z": 28}, "facing": "s"}
   ],
   "cover": [],
   "zones": [],
@@ -252,6 +254,7 @@ var e=`{
           {"type": "computer-task", "squads": {"from": "map", "squad": "cazador-squad-1"}, "task": "hold", "places": ["church"]},
           {"type": "computer-task", "squads": {"from": "map", "squad": "guardia-civil-patrol-2"}, "task": "hold", "places": ["casa-real"]},
           {"type": "computer-task", "squads": {"from": "map", "squad": "cazador-squad-2"}, "task": "hold", "places": ["spawn-2"]},
+          {"type": "computer-task", "squads": {"from": "map", "squad": "mountain-gun-1"}, "task": "hold", "places": ["fort-gun"]},
           {
             "type": "message",
             "side": 1,

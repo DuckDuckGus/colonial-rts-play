@@ -216,7 +216,8 @@ var e=`{
     "squads": {
       "schemaVersion": 5,
       "change": {
-        "guardia-civil-patrol": {"soldiers": {"change": {"guardia-civil": {"count": 6}}}}
+        "guardia-civil-patrol": {"soldiers": {"change": {"guardia-civil": {"count": 6}}}},
+        "cazador-squad": {"soldiers": {"change": {"cazador": {"count": 7}}}}
       }
     }
   }
