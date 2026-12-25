@@ -1,5 +1,5 @@
 var e=`{
-  "schemaVersion": 13,
+  "schemaVersion": 14,
   "id": "dos-pueblos",
   "name": "Dos Pueblos",
   "size": {"width": 128, "depth": 96},

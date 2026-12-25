@@ -1,5 +1,5 @@
 var e=`{
-  "schemaVersion": 13,
+  "schemaVersion": 14,
   "id": "hill-pass",
   "name": "Paso de San Isidro",
   "size": {"width": 80, "depth": 64},

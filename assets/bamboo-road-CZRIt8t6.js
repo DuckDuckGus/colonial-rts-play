@@ -1,5 +1,5 @@
 var e=`{
-  "schemaVersion": 13,
+  "schemaVersion": 14,
   "id": "bamboo-road",
   "name": "The Bamboo Road",
   "size": {"width": 112, "depth": 80},

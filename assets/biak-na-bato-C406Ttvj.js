@@ -1,5 +1,5 @@
 var e=`{
-  "schemaVersion": 13,
+  "schemaVersion": 14,
   "id": "biak-na-bato",
   "name": "Biak-na-Bato",
   "size": {"width": 128, "depth": 96},

@@ -1,5 +1,5 @@
 var e=`{
-  "schemaVersion": 13,
+  "schemaVersion": 14,
   "id": "san-roque",
   "name": "San Roque",
   "size": {"width": 112, "depth": 96},

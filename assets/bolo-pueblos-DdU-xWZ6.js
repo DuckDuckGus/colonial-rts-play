@@ -1,5 +1,5 @@
 var e=`{
-  "schemaVersion": 13,
+  "schemaVersion": 14,
   "id": "bolo-pueblos",
   "name": "Bolo Pueblos",
   "size": {"width": 128, "depth": 96},

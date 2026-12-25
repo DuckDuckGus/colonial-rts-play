@@ -1,5 +1,5 @@
 var e=`{
-  "schemaVersion": 13,
+  "schemaVersion": 14,
   "id": "church-and-bridge",
   "name": "The Church and the Bridge",
   "size": {"width": 80, "depth": 64},
