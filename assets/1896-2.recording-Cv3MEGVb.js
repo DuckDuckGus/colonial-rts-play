@@ -3,7 +3,7 @@ var e=`{
   "recording": {
     "version": 23,
     "map": "bamboo-road",
-    "data": "3479980d42cf344c",
+    "data": "a4e6cad9e1835b0a",
     "seed": 1,
     "ticks": 4998,
     "people": [
