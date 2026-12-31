@@ -2,4 +2,4 @@
 
 The built game, to play in a browser at https://duckduckgus.github.io/colonial-rts-play/.
 
-Playtest build 0a15f54, 2026-12-31. Only the built game is here.
+Playtest build 996c14f, 2026-12-31. Only the built game is here.
